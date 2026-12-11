@@ -11,3 +11,4 @@ The public repositories here are from 2019-2020, when I was teaching myself web 
 ## Elsewhere
 
 - LinkedIn: https://www.linkedin.com/in/oabbass/
+- CV (PDF): https://github.com/osama-abbasss/osama-abbasss/blob/main/Osama_Abbas_CV.pdf
